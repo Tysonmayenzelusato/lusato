@@ -3,14 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Tyson Mayenze Lusato, a developer building useful web and mobile software.">
-  <title>Tyson Mayenze Lusato | Portfolio</title>
+  <meta name="description" content="Portfolio of Tyson Mayenze Lusato, a software developer based in Dodoma, Tanzania, building web and mobile applications.">
+  <meta name="theme-color" content="#1f6a5a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f6a5a'/%3E%3Ctext x='16' y='21' font-family='Arial,Helvetica,sans-serif' font-size='13' font-weight='700' fill='white' text-anchor='middle'%3ETML%3C/text%3E%3C/svg%3E">
+  <title>Tyson Mayenze Lusato | Software Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#home">Skip to content</a>
   <header class="site-header">
     <nav class="nav container">
       <a class="brand" href="#home">TML</a>
@@ -28,26 +31,44 @@
 
   <main id="home">
     <section class="hero">
-      <div class="container hero-inner">
-        <p class="eyebrow">Developer &bull; Web &amp; Mobile</p>
-        <h1>Hi, I'm <span class="accent">Tyson Mayenze Lusato</span>.</h1>
-        <p class="hero-text">
-          I build useful software that solves real problems. I enjoy working across
-          web and mobile, turning ideas into clean, reliable applications.
-        </p>
-        <div class="hero-actions">
-          <a class="btn" href="#projects">View my work</a>
-          <a class="btn btn-outline" href="https://github.com/Tysonmayenzelusato" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+      <div class="container hero-layout">
+        <div class="hero-inner">
+          <p class="eyebrow">Software Developer &bull; Web &amp; Mobile</p>
+          <h1>Hi, I'm <span class="accent">Tyson Mayenze Lusato</span>.</h1>
+          <p class="hero-text">
+            I build practical, user-focused software for real-world needs. From web
+            platforms to mobile applications, I enjoy turning ideas into clean,
+            reliable products.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#projects">View my work</a>
+            <a class="btn btn-outline" href="https://github.com/Tysonmayenzelusato" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="margin-right:2px"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.95c.85 0 1.7.12 2.5.35 1.9-1.32 2.74-1.05 2.74-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/></svg>
+              GitHub profile
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.2a7 7 0 1 1 14 0c0 5-7 11.2-7 11.2Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.7" stroke="currentColor" stroke-width="1.8"/></svg>
+              Dodoma, Tanzania
+            </span>
+            <span class="meta-item meta-available">
+              <span class="status-dot" aria-hidden="true"></span>
+              Open to opportunities
+            </span>
+          </div>
         </div>
-        <div class="hero-meta">
-          <span class="meta-item">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.2a7 7 0 1 1 14 0c0 5-7 11.2-7 11.2Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.7" stroke="currentColor" stroke-width="1.8"/></svg>
-            Dodoma, Tanzania
-          </span>
-          <span class="meta-item">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8"/></svg>
-            Open to opportunities
-          </span>
+        <div class="hero-panel">
+          <div class="hero-panel-card">
+            <img class="hero-photo" src="ty.png" alt="Tyson Mayenze Lusato" width="128" height="128" fetchpriority="high">
+            <p class="hero-panel-name">Tyson Mayenze Lusato</p>
+            <p class="hero-panel-role">Software Developer</p>
+            <div class="hero-panel-tags">
+              <span>Web</span>
+              <span>Mobile</span>
+              <span>Backend</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -232,7 +253,7 @@
               <p class="project-label">Web app</p>
               <span class="project-lang">CSS</span>
             </div>
-            <h3>Gorocery</h3>
+            <h3>Grocery</h3>
             <p class="project-desc">
               An online shopping project focused on making grocery browsing and
               ordering simple and accessible.
@@ -375,31 +396,40 @@
       </div>
     </section>
 
-    <section class="section section-alt" id="contact">        </div>
-      </div>
-    </section>
-
     <section class="section section-alt" id="contact">
       <div class="container contact-wrap">
         <div>
           <p class="eyebrow">Contact</p>
           <h2>Let's connect</h2>
           <p class="section-lead">
-            Interested in working together or want to know more about my projects?
-            The best place to reach me is on GitHub.
+            Interested in collaborating, have an opportunity, or want to learn more
+            about my work? GitHub is the best place to reach me and explore my projects.
           </p>
+          <div class="contact-actions">
+            <a class="btn" href="https://github.com/Tysonmayenzelusato" target="_blank" rel="noopener noreferrer">Visit my GitHub</a>
+          </div>
         </div>
         <div class="contact-card">
-          <p class="contact-label">Find me on</p>
+          <p class="contact-label">Professional profile</p>
           <a class="contact-link" href="https://github.com/Tysonmayenzelusato" target="_blank" rel="noopener noreferrer">
             <span class="contact-icon" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.95c.85 0 1.7.12 2.5.35 1.9-1.32 2.74-1.05 2.74-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/></svg>
             </span>
             <span>
               <span class="contact-name">github.com/Tysonmayenzelusato</span>
-              <span class="contact-note">View profile, projects, and activity</span>
+              <span class="contact-note">View profile, repositories, and activity</span>
             </span>
           </a>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <span class="contact-detail-label">Location</span>
+              <span class="contact-detail-value">Dodoma, Tanzania</span>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-label">Focus</span>
+              <span class="contact-detail-value">Web &amp; Mobile Development</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -407,8 +437,14 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="year"></span> Tyson Mayenze Lusato. Built with care.</p>
-      <a class="back-to-top" href="#home">Back to top &uarr;</a>
+      <div class="footer-left">
+        <p class="footer-brand">Tyson Mayenze Lusato</p>
+        <p class="footer-copy">&copy; <span id="year"></span> All rights reserved.</p>
+      </div>
+      <div class="footer-right">
+        <a class="footer-link" href="https://github.com/Tysonmayenzelusato" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="back-to-top" href="#home">Back to top &uarr;</a>
+      </div>
     </div>
   </footer>
 
