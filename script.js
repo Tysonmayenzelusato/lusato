@@ -63,14 +63,16 @@ const swahili = {
   trackingDescription: 'Mfumo wa wavuti wa kusajili, kufuatilia na kusimamia miradi ya programu. Ulitengenezwa kama kazi ya kikundi kwa kutumia PHP na MySQL.',
   contactEyebrow: 'Mawasiliano',
   contactHeading: 'Tuungane',
-  contactLead: 'Ungependa kushirikiana, una nafasi ya kazi, au ungependa kujua zaidi kuhusu kazi zangu? GitHub ndiyo njia bora ya kuwasiliana nami na kuchunguza miradi yangu.',
+  contactLead: 'Ungependa kushirikiana, una nafasi ya kazi, au ungependa kujua zaidi kuhusu kazi zangu? Unaweza kuwasiliana nami kupitia GitHub au WhatsApp.',
   visitGithub: 'Tembelea GitHub yangu',
+  whatsappMessage: 'Nitumie ujumbe WhatsApp',
   professionalProfile: 'Wasifu wa kitaalamu',
   profileNote: 'Tazama wasifu, miradi na shughuli',
   locationLabel: 'Mahali',
   locationValue: 'Dodoma, Tanzania',
   focusLabel: 'Mwelekeo',
   webMobileDevelopment: 'Utengenezaji wa wavuti na simu',
+  whatsappLabel: 'WhatsApp',
   allRightsReserved: 'Haki zote zimehifadhiwa.',
   backToTop: 'Rudi juu ↑'
 };

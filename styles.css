@@ -780,7 +780,22 @@ ul {
 }
 
 .contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 28px;
+}
+
+.btn-whatsapp {
+  color: #102015;
+  background: #25d366;
+  border-color: #25d366;
+}
+
+.btn-whatsapp:hover {
+  color: #102015;
+  background: #42df7c;
+  border-color: #42df7c;
 }
 
 .contact-card {
@@ -865,6 +880,16 @@ ul {
   color: #f7f5ef;
   font-weight: 500;
   text-align: right;
+}
+
+a.contact-detail-value {
+  text-decoration: none;
+}
+
+a.contact-detail-value:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* ==========================================
